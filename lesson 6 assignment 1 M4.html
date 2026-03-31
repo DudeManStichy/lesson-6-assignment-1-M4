@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>This is text from the title as a pargraph</title>
+</head>
+<style>
+    * {
+        font-family: monospace;
+        text-align: center;
+    }
+
+    button {
+        margin-top: 10px;
+        cursor: pointer;
+        padding: 4px 14px;
+        border: 1px solid black;
+        border-radius: 100px;
+        background-color: white;
+        color: black;
+        font-weight: bold;
+        font-size: 14px;
+    }
+</style>
+<body>
+
+<button type="button" onclick="TitleInParagraph()">Click me</button>
+
+<p id="para1"></p>
+<p id="para2"></p>
+
+<script>
+function TitleInParagraph() {
+    let Titletxt = document.title; // gets page title
+
+    document.getElementById("para1").textContent = Titletxt;
+    document.getElementById("para2").textContent = Titletxt;
+}
+</script>
+
+</body>
+</html>
